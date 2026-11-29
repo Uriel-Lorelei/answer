@@ -36,7 +36,7 @@ hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("python3 ~/.config/ansscripts
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("kitty -e nmtui-connect"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
-hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("code"))
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("zeditor"))
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("steam"))
 hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd("hyprshot -m window -m active -o ~/Pictures/Screenshots"))
